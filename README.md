@@ -1,4 +1,4 @@
-# TikiShark clocks
+# TikiShark ESP 32 Clock Projects
 
 Free desk clocks with two round screens, built on an ESP32. Each one installs from your web browser, with no coding needed.
 
